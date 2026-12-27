@@ -26,6 +26,7 @@ namespace OKP.Core.Interface
             public Torrent TorrentObject;
             public int MetaVersion { get; }
             private readonly byte[] bytes;
+            internal ReadOnlyMemory<byte> Bytes => bytes;
             public TorrentData(string filename)
             {
                 FileInfo = new FileInfo(filename);

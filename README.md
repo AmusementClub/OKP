@@ -127,7 +127,7 @@ Options:
 
 可以使用它来指定一些不方便写在 setting 中的敏感信息，现在支持 `proxy`、`cookie`（可以用来指定 acgnx 的 api token）和 `api_token`（可以用来指定 acgrip 的 API token）。同时指定时，userprop 中的数据会覆盖 setting 的数据。
 
-acgrip 的 token 可以从控制台的 `tpx://acg.rip/1234-abcdefgh...` 中取得，填写 `1234-abcdefgh...` 这一段即可。配置了 `api_token` 的 acgrip 发布不需要 Cookie。
+acgrip 的 `api_token` 填写 API Token 本身，从[控制台](https://acg.rip/ncp/account)获取，配置了 `api_token` 的 acgrip 发布不需要 Cookie。`name` 优先精确匹配发布组名称，个人与发布组同名时以组身份发布。没有同名组时才匹配个人显示名。存在多个同名组或没有匹配的身份时会停止发布。OKP 使用正式接口发布 BBCode 正文，建议种子文件不超过 12 MiB，整个 JSON 请求体不能超过 17 MiB。重复发布时请根据返回的 `existing_id`（如有）核对原帖。
 
 想要替换 / 指定的配置需要与 setting 中的 `site` 和 `name` 相同
 
